@@ -2,15 +2,12 @@
 
 A comprehensive Texas Hold'em poker bot built with proper software architecture and strategic decision-making.
 
-## 🎯 Why This Approach is Better Than the GitHub Project
+> **Project Evolution**: This repository started as a simple poker bot concept and has been completely rebuilt with advanced AI strategy, comprehensive testing, and production-ready architecture.
 
-The referenced GitHub project has several issues:
-- **Overcomplicated**: Uses ML for simple rule-based tasks (hand evaluation)
-- **Data Dependent**: Requires large datasets that may not be available
-- **No Real-time Capability**: More of an analysis tool than a live bot
-- **Missing Strategy**: Lacks opponent modeling and position analysis
+## 🎯 Why This Approach is Superior
 
-Our approach:
+This implementation uses proven software engineering principles rather than overcomplicated ML approaches:
+
 - ✅ **Rule-based hand evaluation** (100% accurate, no training needed)
 - ✅ **Strategic decision making** with position, pot odds, and opponent modeling
 - ✅ **Real-time capable** architecture
